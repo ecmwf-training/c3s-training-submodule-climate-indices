@@ -1,9 +1,17 @@
 channels:
   - conda-forge
 dependencies:
+  - python>=3.11
   - cdsapi
   - numpy
+  - pandas
   - netCDF4
   - xarray
+  - dask
   - matplotlib
   - cartopy
+  - pip
+  - pip:
+    - earthkit
+    - ibicus
+    - icclim>=7.5
