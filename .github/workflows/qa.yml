@@ -28,7 +28,7 @@ jobs:
       has_notebooks: ${{ steps.changed.outputs.has_notebooks }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0
 
@@ -65,7 +65,7 @@ jobs:
   notebook-qa:
     needs: detect-notebooks
     if: needs.detect-notebooks.outputs.has_notebooks == 'true'
-    uses: ecmwf-training/reusable-workflows/.github/workflows/notebook-qa.yml@v1
+    uses: ecmwf-training/reusable-workflows/.github/workflows/notebook-qa.yml@72e5aa7dfb036fca6e49b5f8a8115dfa72c17b60 # v1.3
     with:
       notebooks: ${{ needs.detect-notebooks.outputs.notebooks }}
     secrets:
